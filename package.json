@@ -16,7 +16,7 @@
   },
   "dependencies": {
     "@companieshouse/api-sdk-node": "^2.0.322",
-    "@companieshouse/node-session-handler": "^5.2.8",
+    "@companieshouse/node-session-handler": "^5.2.24",
     "@companieshouse/structured-logging-node": "^2.0.6",
     "@companieshouse/web-security-node": "^4.4.20",
     "@types/nunjucks": "^3.2.1",
@@ -82,8 +82,9 @@
     "get-uri": "8.0.1",
     "pac-proxy-agent": "9.1.0",
     "proxy-agent": "8.0.2",
-    "minimatch": "11.0.1",
-    "glob": "14.0.2"
+    "minimatch": "11.0.10",
+    "glob": "14.0.6",
+    "node-forge": "1.4.4"
   },
   "main": "src/application/Application.ts",
   "keywords": [],
